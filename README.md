@@ -115,7 +115,3 @@ delay(200);  // Milliseconds between readings
 ## License
 
 MIT
-
-```
-
-```
